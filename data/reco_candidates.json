@@ -1,5 +1,5 @@
 {
- "anchor_date": "2026-11-26",
+ "anchor_date": "2026-12-05",
  "window_days": 28,
  "criteria": {
   "min_discount_pct": -5.0,
@@ -9,145 +9,6 @@
   "min_cx_samples": 5
  },
  "candidates": [
-  {
-   "gu": "강남구",
-   "lawd_cd": "11680",
-   "umd": "개포동",
-   "apt": "성원대치2단지아파트",
-   "build_year": 1992,
-   "deal_date": "2026-10-29",
-   "area_sqm": 49.86,
-   "floor": 1,
-   "amount_manwon": 140000,
-   "deal_ppy": 9282,
-   "cx_ppy_median_1y": 13592,
-   "discount_pct": -31.7,
-   "peak_amount": 227000,
-   "drop_from_peak_pct": -38.3,
-   "jeonse_ratio": 31.5,
-   "sale_count_1y": 70,
-   "volume_x_3m": 1.27,
-   "score": 92.0,
-   "reasons": [
-    "1년 평단가 대비 -31.7%"
-   ]
-  },
-  {
-   "gu": "마포구",
-   "lawd_cd": "11440",
-   "umd": "창전동",
-   "apt": "해모로",
-   "build_year": 2007,
-   "deal_date": "2026-11-03",
-   "area_sqm": 59.713,
-   "floor": 1,
-   "amount_manwon": 120000,
-   "deal_ppy": 6643,
-   "cx_ppy_median_1y": 9688,
-   "discount_pct": -31.4,
-   "peak_amount": 181000,
-   "drop_from_peak_pct": -33.7,
-   "jeonse_ratio": 34.3,
-   "sale_count_1y": 11,
-   "volume_x_3m": 1.0,
-   "score": 90.0,
-   "reasons": [
-    "1년 평단가 대비 -31.4%"
-   ]
-  },
-  {
-   "gu": "마포구",
-   "lawd_cd": "11440",
-   "umd": "대흥동",
-   "apt": "마포그랑자이",
-   "build_year": 2020,
-   "deal_date": "2026-11-02",
-   "area_sqm": 59.98,
-   "floor": 18,
-   "amount_manwon": 155000,
-   "deal_ppy": 8543,
-   "cx_ppy_median_1y": 11631,
-   "discount_pct": -26.6,
-   "peak_amount": 232000,
-   "drop_from_peak_pct": -33.2,
-   "jeonse_ratio": 42.2,
-   "sale_count_1y": 17,
-   "volume_x_3m": 0.5,
-   "score": 82.4,
-   "reasons": [
-    "1년 평단가 대비 -26.6%"
-   ]
-  },
-  {
-   "gu": "마포구",
-   "lawd_cd": "11440",
-   "umd": "상암동",
-   "apt": "상암월드컵파크2단지",
-   "build_year": 2003,
-   "deal_date": "2026-10-30",
-   "area_sqm": 59.92,
-   "floor": 16,
-   "amount_manwon": 96000,
-   "deal_ppy": 5296,
-   "cx_ppy_median_1y": 6814,
-   "discount_pct": -22.3,
-   "peak_amount": 146000,
-   "drop_from_peak_pct": -34.2,
-   "jeonse_ratio": 47.0,
-   "sale_count_1y": 26,
-   "volume_x_3m": 0.4,
-   "score": 75.8,
-   "reasons": [
-    "1년 평단가 대비 -22.3%"
-   ]
-  },
-  {
-   "gu": "강남구",
-   "lawd_cd": "11680",
-   "umd": "대치동",
-   "apt": "테헤란로대우아이빌(891-6)",
-   "build_year": 2004,
-   "deal_date": "2026-11-06",
-   "area_sqm": 65.24,
-   "floor": 16,
-   "amount_manwon": 67000,
-   "deal_ppy": 3395,
-   "cx_ppy_median_1y": 4135,
-   "discount_pct": -17.9,
-   "peak_amount": 95000,
-   "drop_from_peak_pct": -29.5,
-   "jeonse_ratio": 77.3,
-   "sale_count_1y": 11,
-   "volume_x_3m": 1.5,
-   "score": 73.7,
-   "reasons": [
-    "1년 평단가 대비 -17.9%",
-    "전세가율 77.3%"
-   ]
-  },
-  {
-   "gu": "강남구",
-   "lawd_cd": "11680",
-   "umd": "삼성동",
-   "apt": "삼성동센트럴아이파크",
-   "build_year": 2018,
-   "deal_date": "2026-11-16",
-   "area_sqm": 123.3,
-   "floor": 16,
-   "amount_manwon": 430000,
-   "deal_ppy": 11529,
-   "cx_ppy_median_1y": 15988,
-   "discount_pct": -27.9,
-   "peak_amount": 478000,
-   "drop_from_peak_pct": -10.0,
-   "jeonse_ratio": 39.2,
-   "sale_count_1y": 10,
-   "volume_x_3m": 0.67,
-   "score": 72.6,
-   "reasons": [
-    "1년 평단가 대비 -27.9%"
-   ]
-  },
   {
    "gu": "강남구",
    "lawd_cd": "11680",
@@ -195,29 +56,6 @@
    ]
   },
   {
-   "gu": "강남구",
-   "lawd_cd": "11680",
-   "umd": "수서동",
-   "apt": "삼성",
-   "build_year": 1997,
-   "deal_date": "2026-11-13",
-   "area_sqm": 59.86,
-   "floor": 6,
-   "amount_manwon": 190000,
-   "deal_ppy": 10493,
-   "cx_ppy_median_1y": 13364,
-   "discount_pct": -21.5,
-   "peak_amount": 242000,
-   "drop_from_peak_pct": -21.5,
-   "jeonse_ratio": 28.9,
-   "sale_count_1y": 12,
-   "volume_x_3m": 1.67,
-   "score": 62.4,
-   "reasons": [
-    "1년 평단가 대비 -21.5%"
-   ]
-  },
-  {
    "gu": "마포구",
    "lawd_cd": "11440",
    "umd": "신수동",
@@ -234,7 +72,7 @@
    "drop_from_peak_pct": -32.6,
    "jeonse_ratio": 50.0,
    "sale_count_1y": 9,
-   "volume_x_3m": 8.0,
+   "volume_x_3m": 2.0,
    "score": 59.9,
    "reasons": [
     "1년 평단가 대비 -14.3%"
@@ -257,102 +95,56 @@
    "drop_from_peak_pct": -28.1,
    "jeonse_ratio": 52.7,
    "sale_count_1y": 9,
-   "volume_x_3m": 8.0,
+   "volume_x_3m": 2.0,
    "score": 55.8,
    "reasons": [
     "1년 평단가 대비 -13.0%"
    ]
   },
   {
-   "gu": "강남구",
-   "lawd_cd": "11680",
-   "umd": "자곡동",
-   "apt": "강남한양수자인(4단지)",
-   "build_year": 2014,
-   "deal_date": "2026-10-30",
-   "area_sqm": 59.97,
-   "floor": 7,
-   "amount_manwon": 116000,
-   "deal_ppy": 6394,
-   "cx_ppy_median_1y": 7009,
-   "discount_pct": -8.8,
-   "peak_amount": 187000,
-   "drop_from_peak_pct": -38.0,
-   "jeonse_ratio": 35.2,
+   "gu": "마포구",
+   "lawd_cd": "11440",
+   "umd": "서교동",
+   "apt": "메세나폴리스",
+   "build_year": 2012,
+   "deal_date": "2026-11-07",
+   "area_sqm": 142.034,
+   "floor": 8,
+   "amount_manwon": 236000,
+   "deal_ppy": 5493,
+   "cx_ppy_median_1y": 6102,
+   "discount_pct": -10.0,
+   "peak_amount": 300000,
+   "drop_from_peak_pct": -21.3,
+   "jeonse_ratio": 67.4,
    "sale_count_1y": 16,
-   "volume_x_3m": 1.5,
-   "score": 47.1,
-   "reasons": [
-    "1년 평단가 대비 -8.8%"
-   ]
-  },
-  {
-   "gu": "강남구",
-   "lawd_cd": "11680",
-   "umd": "압구정동",
-   "apt": "현대6차(78~81,83,84,86,87동)",
-   "build_year": 1978,
-   "deal_date": "2026-11-04",
-   "area_sqm": 144.7,
-   "floor": 6,
-   "amount_manwon": 645000,
-   "deal_ppy": 14736,
-   "cx_ppy_median_1y": 16638,
-   "discount_pct": -11.4,
-   "peak_amount": 890000,
-   "drop_from_peak_pct": -27.5,
-   "jeonse_ratio": 20.0,
-   "sale_count_1y": 5,
    "volume_x_3m": 1.0,
-   "score": 42.6,
+   "score": 50.9,
    "reasons": [
-    "1년 평단가 대비 -11.4%"
+    "1년 평단가 대비 -10.0%"
    ]
   },
   {
    "gu": "강남구",
    "lawd_cd": "11680",
-   "umd": "압구정동",
-   "apt": "현대14차(203,204,205,206동)",
-   "build_year": 1987,
-   "deal_date": "2026-10-29",
-   "area_sqm": 84.98,
-   "floor": 6,
-   "amount_manwon": 510000,
-   "deal_ppy": 19839,
-   "cx_ppy_median_1y": 22548,
-   "discount_pct": -12.0,
-   "peak_amount": 660000,
-   "drop_from_peak_pct": -22.7,
-   "jeonse_ratio": 16.8,
-   "sale_count_1y": 10,
-   "volume_x_3m": 3.0,
-   "score": 40.4,
-   "reasons": [
-    "1년 평단가 대비 -12.0%"
-   ]
-  },
-  {
-   "gu": "강남구",
-   "lawd_cd": "11680",
-   "umd": "수서동",
-   "apt": "강남 더샵 포레스트",
-   "build_year": 2016,
-   "deal_date": "2026-10-30",
-   "area_sqm": 114.4856,
+   "umd": "역삼동",
+   "apt": "대우디오빌플러스",
+   "build_year": 2004,
+   "deal_date": "2026-11-28",
+   "area_sqm": 43.99,
    "floor": 9,
-   "amount_manwon": 273000,
-   "deal_ppy": 7883,
-   "cx_ppy_median_1y": 8491,
-   "discount_pct": -7.2,
-   "peak_amount": 342000,
-   "drop_from_peak_pct": -20.2,
-   "jeonse_ratio": 46.9,
+   "amount_manwon": 41000,
+   "deal_ppy": 3081,
+   "cx_ppy_median_1y": 3231,
+   "discount_pct": -4.7,
+   "peak_amount": 45500,
+   "drop_from_peak_pct": -9.9,
+   "jeonse_ratio": 81.4,
    "sale_count_1y": 10,
-   "volume_x_3m": 3.0,
-   "score": 38.5,
+   "volume_x_3m": 1.0,
+   "score": 38.7,
    "reasons": [
-    "1년 평단가 대비 -7.2%"
+    "전세가율 81.4%"
    ]
   },
   {
@@ -393,35 +185,12 @@
    "discount_pct": -9.5,
    "peak_amount": 500000,
    "drop_from_peak_pct": -24.0,
-   "jeonse_ratio": 21.0,
+   "jeonse_ratio": 21.2,
    "sale_count_1y": 8,
    "volume_x_3m": 1.0,
-   "score": 37.3,
+   "score": 37.4,
    "reasons": [
     "1년 평단가 대비 -9.5%"
-   ]
-  },
-  {
-   "gu": "강남구",
-   "lawd_cd": "11680",
-   "umd": "압구정동",
-   "apt": "현대6차(78~81,83,84,86,87동)",
-   "build_year": 1978,
-   "deal_date": "2026-11-05",
-   "area_sqm": 144.2,
-   "floor": 9,
-   "amount_manwon": 660000,
-   "deal_ppy": 15130,
-   "cx_ppy_median_1y": 16638,
-   "discount_pct": -9.1,
-   "peak_amount": 890000,
-   "drop_from_peak_pct": -25.8,
-   "jeonse_ratio": 20.0,
-   "sale_count_1y": 5,
-   "volume_x_3m": 1.0,
-   "score": 37.0,
-   "reasons": [
-    "1년 평단가 대비 -9.1%"
    ]
   },
   {
@@ -441,33 +210,10 @@
    "drop_from_peak_pct": -10.7,
    "jeonse_ratio": 55.3,
    "sale_count_1y": 5,
-   "volume_x_3m": null,
+   "volume_x_3m": 1.0,
    "score": 36.2,
    "reasons": [
     "1년 평단가 대비 -7.1%"
-   ]
-  },
-  {
-   "gu": "강남구",
-   "lawd_cd": "11680",
-   "umd": "논현동",
-   "apt": "아크로힐스논현",
-   "build_year": 2014,
-   "deal_date": "2026-10-30",
-   "area_sqm": 113.231,
-   "floor": 10,
-   "amount_manwon": 320000,
-   "deal_ppy": 9342,
-   "cx_ppy_median_1y": 10085,
-   "discount_pct": -7.4,
-   "peak_amount": 365000,
-   "drop_from_peak_pct": -12.3,
-   "jeonse_ratio": 47.8,
-   "sale_count_1y": 10,
-   "volume_x_3m": 1.5,
-   "score": 35.2,
-   "reasons": [
-    "1년 평단가 대비 -7.4%"
    ]
   },
   {
@@ -509,103 +255,11 @@
    "peak_amount": 317000,
    "drop_from_peak_pct": -18.0,
    "jeonse_ratio": 41.8,
-   "sale_count_1y": 62,
-   "volume_x_3m": 0.8,
+   "sale_count_1y": 64,
+   "volume_x_3m": 1.08,
    "score": 33.1,
    "reasons": [
     "1년 평단가 대비 -5.8%"
-   ]
-  },
-  {
-   "gu": "강남구",
-   "lawd_cd": "11680",
-   "umd": "대치동",
-   "apt": "은마",
-   "build_year": 1979,
-   "deal_date": "2026-11-04",
-   "area_sqm": 76.79,
-   "floor": 1,
-   "amount_manwon": 303500,
-   "deal_ppy": 13066,
-   "cx_ppy_median_1y": 13861,
-   "discount_pct": -5.7,
-   "peak_amount": 428000,
-   "drop_from_peak_pct": -29.1,
-   "jeonse_ratio": 17.6,
-   "sale_count_1y": 68,
-   "volume_x_3m": 3.15,
-   "score": 31.3,
-   "reasons": [
-    "1년 평단가 대비 -5.7%"
-   ]
-  },
-  {
-   "gu": "강남구",
-   "lawd_cd": "11680",
-   "umd": "도곡동",
-   "apt": "삼성래미안",
-   "build_year": 2001,
-   "deal_date": "2026-11-01",
-   "area_sqm": 122.81,
-   "floor": 8,
-   "amount_manwon": 345000,
-   "deal_ppy": 9287,
-   "cx_ppy_median_1y": 9825,
-   "discount_pct": -5.5,
-   "peak_amount": 405000,
-   "drop_from_peak_pct": -14.8,
-   "jeonse_ratio": 42.5,
-   "sale_count_1y": 9,
-   "volume_x_3m": 0.5,
-   "score": 31.1,
-   "reasons": [
-    "1년 평단가 대비 -5.5%"
-   ]
-  },
-  {
-   "gu": "강남구",
-   "lawd_cd": "11680",
-   "umd": "대치동",
-   "apt": "은마",
-   "build_year": 1979,
-   "deal_date": "2026-10-30",
-   "area_sqm": 76.79,
-   "floor": 1,
-   "amount_manwon": 304500,
-   "deal_ppy": 13109,
-   "cx_ppy_median_1y": 13861,
-   "discount_pct": -5.4,
-   "peak_amount": 428000,
-   "drop_from_peak_pct": -28.9,
-   "jeonse_ratio": 17.6,
-   "sale_count_1y": 68,
-   "volume_x_3m": 3.15,
-   "score": 30.6,
-   "reasons": [
-    "1년 평단가 대비 -5.4%"
-   ]
-  },
-  {
-   "gu": "강남구",
-   "lawd_cd": "11680",
-   "umd": "대치동",
-   "apt": "은마",
-   "build_year": 1979,
-   "deal_date": "2026-10-31",
-   "area_sqm": 84.43,
-   "floor": 1,
-   "amount_manwon": 330000,
-   "deal_ppy": 12921,
-   "cx_ppy_median_1y": 13861,
-   "discount_pct": -6.8,
-   "peak_amount": 428000,
-   "drop_from_peak_pct": -22.9,
-   "jeonse_ratio": 17.6,
-   "sale_count_1y": 68,
-   "volume_x_3m": 3.15,
-   "score": 30.3,
-   "reasons": [
-    "1년 평단가 대비 -6.8%"
    ]
   },
   {
@@ -632,29 +286,6 @@
    ]
   },
   {
-   "gu": "마포구",
-   "lawd_cd": "11440",
-   "umd": "노고산동",
-   "apt": "현대벤처빌",
-   "build_year": 2002,
-   "deal_date": "2026-11-05",
-   "area_sqm": 36.0,
-   "floor": 14,
-   "amount_manwon": 29000,
-   "deal_ppy": 2663,
-   "cx_ppy_median_1y": 2709,
-   "discount_pct": -1.7,
-   "peak_amount": 29500,
-   "drop_from_peak_pct": -1.7,
-   "jeonse_ratio": 80.7,
-   "sale_count_1y": 12,
-   "volume_x_3m": 4.0,
-   "score": 28.4,
-   "reasons": [
-    "전세가율 80.7%"
-   ]
-  },
-  {
    "gu": "강남구",
    "lawd_cd": "11680",
    "umd": "개포동",
@@ -670,8 +301,8 @@
    "peak_amount": 165500,
    "drop_from_peak_pct": -15.4,
    "jeonse_ratio": 24.5,
-   "sale_count_1y": 70,
-   "volume_x_3m": 1.27,
+   "sale_count_1y": 71,
+   "volume_x_3m": 1.67,
    "score": 28.4,
    "reasons": [
     "1년 평단가 대비 -6.7%"
@@ -681,46 +312,23 @@
    "gu": "강남구",
    "lawd_cd": "11680",
    "umd": "대치동",
-   "apt": "은마",
-   "build_year": 1979,
-   "deal_date": "2026-10-31",
-   "area_sqm": 84.43,
+   "apt": "한보미도맨션2",
+   "build_year": 1985,
+   "deal_date": "2026-11-16",
+   "area_sqm": 84.96,
    "floor": 1,
-   "amount_manwon": 333000,
-   "deal_ppy": 13038,
-   "cx_ppy_median_1y": 13861,
-   "discount_pct": -5.9,
-   "peak_amount": 428000,
-   "drop_from_peak_pct": -22.2,
-   "jeonse_ratio": 17.6,
-   "sale_count_1y": 68,
-   "volume_x_3m": 3.15,
-   "score": 28.2,
+   "amount_manwon": 345000,
+   "deal_ppy": 13424,
+   "cx_ppy_median_1y": 14397,
+   "discount_pct": -6.8,
+   "peak_amount": 380000,
+   "drop_from_peak_pct": -9.2,
+   "jeonse_ratio": 27.0,
+   "sale_count_1y": 17,
+   "volume_x_3m": 1.33,
+   "score": 26.2,
    "reasons": [
-    "1년 평단가 대비 -5.9%"
-   ]
-  },
-  {
-   "gu": "강남구",
-   "lawd_cd": "11680",
-   "umd": "수서동",
-   "apt": "신동아",
-   "build_year": 1992,
-   "deal_date": "2026-11-03",
-   "area_sqm": 39.51,
-   "floor": 1,
-   "amount_manwon": 158500,
-   "deal_ppy": 13262,
-   "cx_ppy_median_1y": 14182,
-   "discount_pct": -6.5,
-   "peak_amount": 185000,
-   "drop_from_peak_pct": -14.3,
-   "jeonse_ratio": 26.5,
-   "sale_count_1y": 38,
-   "volume_x_3m": 0.83,
-   "score": 28.1,
-   "reasons": [
-    "1년 평단가 대비 -6.5%"
+    "1년 평단가 대비 -6.8%"
    ]
   },
   {
@@ -739,11 +347,34 @@
    "peak_amount": 165500,
    "drop_from_peak_pct": -14.2,
    "jeonse_ratio": 24.5,
-   "sale_count_1y": 70,
-   "volume_x_3m": 1.27,
+   "sale_count_1y": 71,
+   "volume_x_3m": 1.67,
    "score": 25.1,
    "reasons": [
     "1년 평단가 대비 -5.3%"
+   ]
+  },
+  {
+   "gu": "마포구",
+   "lawd_cd": "11440",
+   "umd": "노고산동",
+   "apt": "현대벤처빌",
+   "build_year": 2002,
+   "deal_date": "2026-11-14",
+   "area_sqm": 83.91,
+   "floor": 20,
+   "amount_manwon": 70000,
+   "deal_ppy": 2758,
+   "cx_ppy_median_1y": 2720,
+   "discount_pct": 1.4,
+   "peak_amount": 70000,
+   "drop_from_peak_pct": 0.0,
+   "jeonse_ratio": 79.3,
+   "sale_count_1y": 11,
+   "volume_x_3m": 4.0,
+   "score": 21.0,
+   "reasons": [
+    "전세가율 79.3%"
    ]
   },
   {
@@ -767,52 +398,6 @@
    "score": 20.6,
    "reasons": [
     "전세가율 83.2%"
-   ]
-  },
-  {
-   "gu": "마포구",
-   "lawd_cd": "11440",
-   "umd": "노고산동",
-   "apt": "현대벤처빌",
-   "build_year": 2002,
-   "deal_date": "2026-11-14",
-   "area_sqm": 83.91,
-   "floor": 20,
-   "amount_manwon": 70000,
-   "deal_ppy": 2758,
-   "cx_ppy_median_1y": 2714,
-   "discount_pct": 1.6,
-   "peak_amount": 70000,
-   "drop_from_peak_pct": 0.0,
-   "jeonse_ratio": 78.6,
-   "sale_count_1y": 12,
-   "volume_x_3m": 4.0,
-   "score": 20.4,
-   "reasons": [
-    "전세가율 78.6%"
-   ]
-  },
-  {
-   "gu": "강남구",
-   "lawd_cd": "11680",
-   "umd": "대치동",
-   "apt": "테헤란로대우아이빌(891-6)",
-   "build_year": 2004,
-   "deal_date": "2026-11-06",
-   "area_sqm": 59.83,
-   "floor": 8,
-   "amount_manwon": 87300,
-   "deal_ppy": 4824,
-   "cx_ppy_median_1y": 4135,
-   "discount_pct": 16.7,
-   "peak_amount": 95000,
-   "drop_from_peak_pct": -8.1,
-   "jeonse_ratio": 77.3,
-   "sale_count_1y": 11,
-   "volume_x_3m": 1.5,
-   "score": -6.1,
-   "reasons": [
-    "전세가율 77.3%"
    ]
   }
  ]
